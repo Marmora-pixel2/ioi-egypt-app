@@ -43,6 +43,7 @@ nav button.gold{background:rgba(232,169,34,.2);border-radius:12px;margin:4px 3px
 section{scroll-margin-top:calc(72px + env(safe-area-inset-top,0px))}.sec{font-size:1.25rem;margin:28px 0 6px;padding-top:12px;border-top:1px solid var(--line)}#s-me{min-height:70vh}
 nav button span{display:block;font-size:1.3rem;line-height:1.2}nav button.on{box-shadow:inset 0 3px 0 var(--c)}nav button,nav button.on{color:var(--ink);white-space:nowrap;font-size:.64rem;padding-inline:0;min-width:0}nav button.on{font-weight:800}
 .tg{cursor:pointer;color:var(--pri)}.tg span{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--gold);color:#2B1B00;font-size:1.05rem;margin-inline-start:6px;vertical-align:middle;box-shadow:0 2px 0 rgba(0,0,0,.2)}.hint{color:var(--goldt);font-size:.78rem;font-weight:600;margin-top:2px}.fly{width:100%;border-radius:10px;margin-top:8px;display:block}
+.lrn{--card:#0F4C7C;--ink:#FFD54A;--mut:#F4DE9A;--pri:#FFD54A;--line:#2A6A9E;background:#0A3B63;color:var(--ink);border-radius:16px;padding:6px 14px 14px}.lrn .btn{color:#06223A}
 .yr{font-size:1.4rem;font-weight:800;color:var(--pri);margin:18px 0 4px}.tl{border-inline-start:3px solid var(--acc);padding-inline-start:12px}.tl .card{margin:8px 0}.big{font-size:2rem;font-weight:800;color:var(--pri);line-height:1.1}
 </style>
 </head>
@@ -61,7 +62,7 @@ const T={
 ar:{home:"الرئيسية",events:"الفعاليات",learn:"تعلّم",certs:"شهاداتي",me:"حسابي",
 wel:"أهلًا بك في IOI مصر",sub:"تعلّم عن البحار والمحيطات، وسجّل في الورش والدورات، واحصل على شهادتك.",
 next:"الفعالية القادمة",qd:"سؤال اليوم",reg:"سجّل الآن",done:"تم التسجيل ✓",
-e1:"الاقتصاد الأزرق المستدام: التحديات البيئية والفرص الاقتصادية",e1d:"13–25 ديسمبر 2026 · 7–10 مساءً · 21 ساعة تدريبية · عبر زووم",
+e1:"ثاني برامج أكاديمية المحيطات أونلاين لعام 2026 (بالعربي): الاقتصاد الأزرق المستدام: التحديات البيئية والفرص الاقتصادية",e1d:"13–25 ديسمبر 2026 · 7–10 مساءً · 21 ساعة تدريبية · عبر زووم",
 e2:"ورشة عمل بالمعهد القومي، بلطيم",e2d:"20 ديسمبر 2026",
 e3:"اليوم العالمي للمحيطات",e3d:"8 يونيو 2027 · حملات توعية وتنظيف شواطئ",
 fc:"بطاقات المراجعة",tap:"اضغط لقلب البطاقة",nxt:"التالية",quiz:"اختبر نفسك",again:"أعد المحاولة",
@@ -73,7 +74,7 @@ qs:[["أي مما يلي مثال على الاقتصاد الأزرق؟",["ال
 en:{home:"Home",events:"Events",learn:"Learn",certs:"Certificates",me:"Profile",
 wel:"Welcome to IOI Egypt",sub:"Learn about seas and oceans, register for workshops and courses, and earn your certificate.",
 next:"Next event",qd:"Question of the day",reg:"Register",done:"Registered ✓",
-e1:"Sustainable Blue Economy: Environmental Challenges and Economic Opportunities",e1d:"13–25 Dec 2026 · 7–10 pm · 21 training hours · on Zoom",
+e1:"Second 2026 IOI Egypt Online Academy programme (in Arabic): Sustainable Blue Economy: Environmental Challenges and Economic Opportunities",e1d:"13–25 Dec 2026 · 7–10 pm · 21 training hours · on Zoom",
 e2:"NIOF workshop, Baltim",e2d:"20 Dec 2026",
 e3:"World Oceans Day",e3d:"8 Jun 2027 · awareness campaigns and beach clean-ups",
 fc:"Flashcards",tap:"Tap to flip the card",nxt:"Next",quiz:"Test yourself",again:"Try again",
@@ -91,7 +92,7 @@ const H=[[2015,[["الاحتفال باليوم العالمي للمحيطات 
 [2023,[["أكاديمية المحيطات بالعربي: مساهمة أهداف التنمية المستدامة في حماية البيئة البحرية","Ocean Academy in Arabic: Contribution of SDGs to Marine Environmental Conservation","9–30 يوليو","9–30 Jul"]]],
 [2024,[["ورشة: المحيطات وتحديات المناخ (جامعة السويس)","Workshop: Ocean and Climate Challenges (Suez University)","25 يونيو","25 Jun"],["أول برنامج تدريبي لـ IOI عن حوكمة المحيطات بالكامل بالعربي، وإطلاق مركز IOI مصر للتدريب (السويس والغردقة)","First IOI ocean governance training programme fully in Arabic, and launch of the IOI Egypt Training Centre (Suez and Hurghada)","3–28 نوفمبر","3–28 Nov",["t24en","t24ar"]],["دورة أونلاين (أكاديمية المحيطات): الاقتصاد الأزرق المستدام — التحديات البيئية والفرص الاقتصادية","Online course (Ocean Academy): Sustainable Blue Economy — Environmental Challenges and Economic Opportunities","14–26 ديسمبر · 21 ساعة · عبر زووم","14–26 Dec · 21 hours · Zoom",["d24ar"]]]],
 [2025,[["ورشة: البحار المصرية — الحوكمة والقانون والإدارة (السويس)","Workshop: The Egyptian Seas — Governance, Law and Management (Suez)","15–18 سبتمبر · 20 مشاركًا","15–18 Sep · 20 participants"],["ورشة: التنمية المستدامة للبحر الأحمر (الغردقة)","Workshop: Red Sea Sustainable Development (Hurghada)","12–15 أكتوبر · 22 مشاركًا","12–15 Oct · 22 participants"],["أكاديمية المحيطات أونلاين: الاقتصاد الأزرق المستدام — التحديات البيئية والفرص الاقتصادية","Online Ocean Academy: Sustainable Blue Economy — Environmental Challenges and Economic Opportunities","8–20 نوفمبر · يوم بعد يوم · 7–10 مساءً · زووم","8–20 Nov · every other day · 7–10 pm · Zoom",["o25ar"]]]],
-[2026,[["أول برامج أكاديمية المحيطات أونلاين لعام 2026 (بالعربي): أهداف التنمية المستدامة ومساهمتها في الحفاظ على البيئة البحرية","First 2026 IOI Egypt Online Academy programme (in Arabic): SDGs and their contribution to marine environmental conservation","12–24 يوليو · يوم بعد يوم · 7–10 مساءً · زووم","12–24 Jul · every other day · 7–10 pm · Zoom",["j26en","j26ar"]],["البرنامج التدريبي الإقليمي لتنمية القدرات البشرية 2026: البحر الأحمر والخليج العربي (السويس والغردقة)","2026 regional training programme for human capacity development: Red Sea and Arabian Gulf (Suez and Hurghada)","نوفمبر 2026","Nov 2026",["n26b_ar"]],["دورة أونلاين: الاقتصاد الأزرق المستدام","Online course: Sustainable Blue Economy","13–25 ديسمبر · 21 ساعة","13–25 Dec · 21 hours",["d26ar"]],["ورشة عمل بالمعهد القومي، بلطيم","NIOF workshop, Baltim","20 ديسمبر","20 Dec"]]]];
+[2026,[["أول برامج أكاديمية المحيطات أونلاين لعام 2026 (بالعربي): أهداف التنمية المستدامة ومساهمتها في الحفاظ على البيئة البحرية","First 2026 IOI Egypt Online Academy programme (in Arabic): SDGs and their contribution to marine environmental conservation","12–24 يوليو · يوم بعد يوم · 7–10 مساءً · زووم","12–24 Jul · every other day · 7–10 pm · Zoom",["j26en","j26ar"]],["البرنامج التدريبي الإقليمي لتنمية القدرات البشرية 2026: البحر الأحمر والخليج العربي (السويس والغردقة)","2026 regional training programme for human capacity development: Red Sea and Arabian Gulf (Suez and Hurghada)","نوفمبر 2026","Nov 2026",["n26b_ar"]],["ثاني برامج أكاديمية المحيطات أونلاين لعام 2026 (بالعربي): الاقتصاد الأزرق المستدام — التحديات البيئية والفرص الاقتصادية","Second 2026 IOI Egypt Online Academy programme (in Arabic): Sustainable Blue Economy — Environmental Challenges and Economic Opportunities","13–25 ديسمبر · 21 ساعة","13–25 Dec · 21 hours",["d26ar"]],["ورشة عمل بالمعهد القومي، بلطيم","NIOF workshop, Baltim","20 ديسمبر","20 Dec"]]]];
 const SB=(window.SUPABASE_URL&&window.supabase)?supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY):null;
 let regOpen=0,dp=null;
 const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
@@ -109,6 +110,7 @@ if(reged[k])return `<div class="mut" style="margin-top:8px">${t('done')}</div>`;
 if(regOpen==k)return regForm(k);
 return `<button class="btn gold" onclick="regOpen=${k};render()">${t('reg')}</button>`}
 async function loadActs(){if(!SB)return;try{const {data}=await SB.from('activities').select('*').order('sort');if(!data||!data.length)return;data.forEach(r=>{let y=H.find(h=>h[0]==r.year);if(!y){y=[r.year,[]];H.push(y);H.sort((a,b)=>a[0]-b[0])}y[1].push([r.title_ar||r.title_en,r.title_en||r.title_ar,r.date_ar||'',r.date_en||'',...(r.images&&r.images.length?[r.images]:[])])});HN=H.reduce((a,y)=>a+y[1].length,0);render()}catch(e){}}
+const Y26=H.find(h=>h[0]==2026)[1];Y26.splice(0,4,Y26[2],Y26[0],Y26[1],Y26[3]);
 const OP={};function tgl(k){OP[k]=!OP[k];render()}
 function hc(e,k){const ti=L=='ar'?e[0]:e[1],d=L=='ar'?e[2]:e[3],im=e[4];if(!im)return `<div class="card"><h3>${ti}</h3><div class="mut">${d}</div></div>`;const o=OP[k],ks=im.slice().sort((a,b)=>(b.slice(-2)==L)-(a.slice(-2)==L));return `<div class="card"><h3 class="tg" onclick="tgl('${k}')">${ti} <span>${o?'▴':'▾'}</span></h3><div class="mut">${d}</div>${o?'':`<div class="hint">${t('tapf')}</div>`}${o?ks.map(x=>`<img class="fly" src="${IM[x]||x}" alt="">`).join(''):''}</div>`}
 let HN=H.reduce((a,y)=>a+y[1].length,0);
@@ -120,7 +122,7 @@ function render(){
 document.documentElement.lang=L;document.documentElement.dir=L=='ar'?'rtl':'ltr';
 $('#lang').textContent=L=='ar'?'English':'عربي';$('#nm1').textContent=L=='ar'?'IOI مصر':'IOI Egypt';$('#nm2').textContent=L=='ar'?'بالتعاون مع المعهد القومي لعلوم البحار والمصايد':'In cooperation with NIOF';$('#lang').onclick=()=>setL(L=='ar'?'en':'ar');
 $('#nav').innerHTML=tabs.map(([k,i])=>`<button class="${k==tab?'on':''}" style="--c:${C[k]}" onclick="go('${k}')"><span>${i}</span>${t(k)}</button>`).join('');
-$('#app').innerHTML=V[tab]();document.querySelectorAll('[data-logo]').forEach(i=>i.src=LOGO[i.dataset.logo]);}
+$('#app').innerHTML=tab=='learn'?'<div class="lrn">'+V[tab]()+'</div>':V[tab]();document.querySelectorAll('[data-logo]').forEach(i=>i.src=LOGO[i.dataset.logo]);}
 function go(k){tab=k;scrollTo(0,0);try{location.hash=k=='home'?'':k}catch(e){}render()}
 const ev=(k,i)=>`<div class="card"><span class="tag">${t('events')}</span><h3>${t('e'+k)}</h3><div class="mut">${t('e'+k+'d')}</div>${k==1?`<img src="${FLY}" alt="" style="width:100%;border-radius:10px;margin-top:8px">`:''}${k==1?`<a class="btn gold" href="https://forms.gle/CQTMi92oXfVsLB1W9" target="_blank" rel="noopener">${t('reg')}</a>`:regUI(k)}</div>`;
 const V={
